@@ -89,11 +89,7 @@ footer{background:#fff}
 <div class="card-heading"><span class="server-icon" aria-hidden="true"><i></i><i></i><i></i></span><span>Compute Engine instance</span></div>
 <p class="ip-label" id="ip-title">Application server private IP address</p>
 <code class="ip-value">
-<%--
-    =================================================================
-    TO DO - TASK: DISPLAY THE APPLICATION SERVER PRIVATE IP ADDRESS
-    =================================================================
---%>
+<%= request.getLocalAddr() %>
 </code>
 <div class="card-line"></div>
 <div class="detail"><span>Application runtime</span><strong>Java / JSP</strong></div>
